@@ -1,0 +1,43 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.header,
+.footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #555;
+}
+
+.header h1 {
+    font-size: 2.5rem;
+}
+
+.header p {
+    margin-bottom: 50px;
+}
+
+.footer {
+    margin-top: 50px;
+    font-size: 0.8rem;
+}
+
+.loading {
+    height: 200px;
+    width: 200px;
+    border: 12px solid black;
+    border-radius: 50%;
+    border-right-color: aqua;
+    animation: spin 1s ease infinite;
+}
+
+@keyframes spin {
+    100% {
+        transform: rotate(360deg);
+    }
+}
